@@ -1,12 +1,13 @@
 ---
 title: Webhooks and API
-description: Connect your tour website to other tools with webhooks and the API so bookings, trips, and customer data can move where you need them.
+description: >-
+  Connect your tour website to other tools with webhooks and the API so
+  bookings, trips, and customer data can move where you need them.
 type: reference
 ---
-
 ## What this add-on does
 
-Webhooks and API help your WP Travel Engine site share booking data with other tools.
+Webhooks and API let your WP Travel Engine site share booking data with other tools.
 
 A **webhook** is an automatic notification sent from one system to another when something happens. For example, when someone sends an enquiry for a trek or books a multi-day package, your site can send that information out right away.
 
@@ -18,26 +19,24 @@ It gives you two main ways to connect your tour business systems:
 - **REST API** - pull data in when another app asks for it
 
 <Callout kind="info" collapsed="false">
-
-This add-on is useful if you want to connect your tour site to a CRM, accounting software, WhatsApp or SMS tools, reporting dashboards, or a customer app. It also helps if you work with a developer who is building custom tools for your business.
-
+  This add-on is useful if you want to connect your tour site to a CRM, accounting software, WhatsApp or SMS tools, reporting dashboards, or a customer app. It also helps if you work with a developer who is building custom tools for your business.
 </Callout>
 
 ## Why this is useful for your tour business
 
 You can use this add-on to cut down manual work and keep your booking information up to date across the tools you already use.
 
-- **Send new bookings into tools like Pabbly, Zapier, or Make** so your team does not need to copy customer details by hand.
+- **Push new bookings into tools like Pabbly, Zapier, or Make** so your team does not need to copy customer details by hand.
 - **Automate WhatsApp, SMS, or email notifications** when someone books a day tour, pays for a private trip, or sends an enquiry.
 - **Connect with CRM or accounting tools** so your sales and finance records stay current.
 - **Build a customer portal or mobile app** where travelers can check their trips, payments, or booking history.
 - **Keep data secure and up to date** with structured access that happens in real time or on request.
 
-That gives you the big picture. Next, make sure you have everything ready before you start.
-
 ## What you'll need before you start
 
 Check these first so the setup goes smoothly.
+
+Most sites finish the whole setup in about ten minutes, including a first test booking.
 
 ### Core requirements
 
@@ -46,9 +45,7 @@ Check these first so the setup goes smoothly.
 - HTTPS recommended
 
 <Callout kind="info" collapsed="false">
-
-The Bookings API endpoints return booking details only for bookings created after WP Travel Engine v6.7.0. These bookings use the new calculation system in Cart Version 4.0+.
-
+  The Bookings API endpoints return booking details only for bookings created after WP Travel Engine v6.7.0. These bookings use the new calculation system in Cart Version 4.0+.
 </Callout>
 
 ### Plugin requirements
@@ -58,9 +55,7 @@ The Bookings API endpoints return booking details only for bookings created afte
 - Webhooks and API add-on activated
 
 <Callout kind="info" collapsed="false">
-
-See [how to activate a Pro add-on license key](/article/activate-pro-addon-license-key/) if you need help installing and activating the add-on.
-
+  See [how to activate a Pro add-on license key](/article/activate-pro-addon-license-key/) if you need help installing and activating the add-on.
 </Callout>
 
 ### For webhooks
@@ -81,7 +76,7 @@ A **POST request** means your site sends data to another tool.
 
 Once these basics are in place, you are ready to see what the add-on can do.
 
-## Key features
+## Main features
 
 These are the main things the add-on gives you.
 
@@ -111,25 +106,20 @@ What you'll need before you start: your external webhook URL ready to paste into
 
 <Steps>
   <Step title="Open Webhooks and API settings" title-type="p">
-
     This is where you manage webhook connections on your site.
 
     In the left sidebar of your WordPress dashboard, go to **WP Travel Engine**, then **Settings**, then **Webhooks & API**. You may also see it under **Bookings**, then **Settings**, then **Webhooks & API**.
-
   </Step>
 
   <Step title="Add a new webhook" title-type="p">
-
     This creates a new connection for the tool you want to send data to.
 
     Click **Add New Webhook**.
 
     <Image />
-
   </Step>
 
   <Step title="Fill in the webhook details" title-type="p">
-
     This tells WP Travel Engine where to send the data and which event should trigger it.
 
     Enter:
@@ -137,17 +127,14 @@ What you'll need before you start: your external webhook URL ready to paste into
     - **Name:** "My First Webhook"
     - **Endpoint URL:** `https://your-app.com/webhook-receiver`
     - **Events:** Check "Enquiry Created"
-
   </Step>
 
   <Step title="Save the webhook" title-type="p">
-
     Saving the webhook turns the connection into something your site can use.
 
     Click **Add Webhook**. A secret key is generated automatically. Save that key because it is used later for signature verification.
 
     <Image />
-
   </Step>
 </Steps>
 
@@ -159,47 +146,37 @@ What you'll need before you start: a Pabbly workflow open and ready to receive d
 
 <Steps>
   <Step title="Open Pabbly Connect" title-type="p">
-
     This is where you tell Pabbly to wait for data from your website.
 
     Go to Pabbly and create a new workflow.
-
   </Step>
 
   <Step title="Add a webhook trigger" title-type="p">
-
     This tells Pabbly what kind of connection it should listen for.
 
     Choose **Webhook** as the trigger step.
-
   </Step>
 
   <Step title="Capture the webhook response" title-type="p">
-
     This puts Pabbly into waiting mode so it can catch the next message sent from your site.
 
     Click **Capture Webhook Response**. Pabbly will show "Waiting for webhook response…"
-
   </Step>
 
   <Step title="Trigger the event in WordPress" title-type="p">
-
     This sends a real event from your site so Pabbly has something to capture.
 
     On your website, submit an enquiry form or trigger the event you selected when you created the webhook.
 
     <Image />
-
   </Step>
 
   <Step title="Check the response in Pabbly" title-type="p">
-
     This confirms the connection is working.
 
     If everything is set up correctly, Pabbly shows "Webhook Response Received" and displays the full JSON payload sent by your site.
 
     <Image />
-
   </Step>
 </Steps>
 
@@ -218,22 +195,20 @@ X-WTE-Signature: sha256=<hash>
 This signature helps confirm that the webhook really came from your site and was not changed on the way.
 
 <Callout kind="info" collapsed="false">
-
-If you are working with a developer, ask them to verify the signature before trusting the webhook data. They should hash the raw POST body, compare it to the `X-WTE-Signature` header, and use a timing-safe comparison such as `hash_equals()`.
-
+  If you are working with a developer, ask them to verify the signature before trusting the webhook data. They should hash the raw POST body, compare it to the `X-WTE-Signature` header, and use a timing-safe comparison such as `hash_equals()`.
 </Callout>
 
 #### Retry logic
 
 If the tool receiving your webhook is down or slow, WP Travel Engine tries again automatically.
 
-| Attempt | Timing | Notification |
-| ------- | ------ | ------------ |
-| 1 | Immediate | - |
-| 2 | 1 minute | - |
-| 3 | 5 minutes | Warning email |
-| 4 | 15 minutes | Warning email |
-| 5 | 30 minutes | Critical email + auto-disable |
+| Attempt | Timing     | Notification                  |
+| ------- | ---------- | ----------------------------- |
+| 1       | Instantly  | -                             |
+| 2       | 1 minute   | -                             |
+| 3       | 5 minutes  | Warning email                 |
+| 4       | 15 minutes | Warning email                 |
+| 5       | 30 minutes | Critical email + auto-disable |
 
 In plain terms, this means your site does not give up after one failed try. It keeps trying for a while, and if the problem continues, it warns you by email and can disable the webhook to prevent repeated failures.
 
@@ -253,31 +228,25 @@ What you'll need before you start: permission to manage WP Travel Engine setting
 
 <Steps>
   <Step title="Open API Keys settings" title-type="p">
-
     This is where you create the login details another app will use to access your data.
 
     Go to **WP Travel Engine**, then **Settings**, then **Webhooks & API**, then **API Keys**.
 
     <Image />
-
   </Step>
 
   <Step title="Generate a key" title-type="p">
-
     This creates the API login details for your connection.
 
     Click **Generate API Key**. Choose the permissions you need. Then copy the Key and Secret.
-
   </Step>
 
   <Step title="Save the key" title-type="p">
-
     Saving makes the new key active.
 
     Click **Add API**.
 
     <Image />
-
   </Step>
 </Steps>
 
@@ -290,24 +259,21 @@ This method is useful for quick testing in Postman or for checking whether your 
 It is less secure because your key and secret appear in the URL.
 
 ```bash
-curl "https://yoursite.com/wp-json/wptravelengine/api/v1/bookings?accesstoken=wte...&accesssecret=wtesec..."
+curl "https://example.com/wp-json/wptravelengine/api/v1/bookings?accesstoken=wte...&accesssecret=wtesec..."
 ```
 
 What you'll need before you start: your API Key and Secret copied somewhere you can paste from.
 
 <Steps>
   <Step title="Create a GET request" title-type="p">
-
     This tells Postman you want to fetch information from your site.
 
     Open Postman, click **New**, then **HTTP Request**, and set the method to GET.
 
     <Image />
-
   </Step>
 
   <Step title="Enter the endpoint URL" title-type="p">
-
     This is the web address for the bookings list.
 
     Enter this URL without any parameters:
@@ -315,37 +281,30 @@ What you'll need before you start: your API Key and Secret copied somewhere you 
     ```typescript
     https://yoursite.com/wp-json/wptravelengine/api/v1/bookings
     ```
-
   </Step>
 
   <Step title="Add the credentials as params" title-type="p">
-
     This tells Postman how to prove it has permission to access your API.
 
     Go to the **Params** tab and add:
 
-    | Key | Value |
-    | --- | ----- |
-    | Access-Token | YOUR_API_KEY |
-    | Access-Secret | YOUR_API_SECRET |
-
+    | Key           | Value             |
+    | ------------- | ----------------- |
+    | Access-Token  | YOUR\_API\_KEY    |
+    | Access-Secret | YOUR\_API\_SECRET |
   </Step>
 
   <Step title="Send and review" title-type="p">
-
     This checks whether the connection works and whether your site returns booking data.
 
     Click **Send** and review the JSON response.
 
     <Image />
-
   </Step>
 </Steps>
 
 <Callout kind="alert" collapsed="false">
-
-This method is not secure for normal use. Your API key and secret appear in the URL. URLs can be saved in browser history and logged by servers, plugins, firewalls, analytics tools, CDNs, and reverse proxies. Use this method only for quick debugging, testing on non-production sites, or tools that do not support headers.
-
+  This method is not secure for normal use. Your API key and secret appear in the URL. URLs can be saved in browser history and logged by servers, plugins, firewalls, analytics tools, CDNs, and reverse proxies. Use this method only for quick debugging, testing on non-production sites, or tools that do not support headers.
 </Callout>
 
 If the quick test works, use the more secure method below for anything long term or production-facing.
@@ -373,15 +332,12 @@ What you'll need before you start: your API Key and Secret ready to paste into t
 
 <Steps>
   <Step title="Create a GET request" title-type="p">
-
     This starts a secure test request in Postman.
 
     Open Postman, click **New**, then **HTTP Request**, and set the method to GET.
-
   </Step>
 
   <Step title="Enter the endpoint URL" title-type="p">
-
     This is the same bookings endpoint used in the quick test.
 
     ```typescript
@@ -389,37 +345,30 @@ What you'll need before you start: your API Key and Secret ready to paste into t
     ```
 
     <Image />
-
   </Step>
 
   <Step title="Add the credentials as headers" title-type="p">
-
     This keeps your credentials out of the URL.
 
     Go to the **Headers** tab and add:
 
-    | Key | Value |
-    | --- | ----- |
-    | Access-Token | YOUR_API_KEY |
-    | Access-Secret | YOUR_API_SECRET |
-
+    | Key           | Value             |
+    | ------------- | ----------------- |
+    | Access-Token  | YOUR\_API\_KEY    |
+    | Access-Secret | YOUR\_API\_SECRET |
   </Step>
 
   <Step title="Send and review" title-type="p">
-
     This confirms the secure setup is working.
 
     Click **Send**. The JSON response appears below.
 
     <Image />
-
   </Step>
 </Steps>
 
 <Callout kind="tip" collapsed="false">
-
-Use the params method only for quick testing or checking whether your keys work. Use the headers method for anything secure, recommended, or production-facing.
-
+  Use the params method only for quick testing or checking whether your keys work. Use the headers method for anything secure, recommended, or production-facing.
 </Callout>
 
 ### Example: Retrieve a trip
@@ -428,15 +377,12 @@ What you'll need before you start: the trip ID for the trip you want to look up.
 
 <Steps>
   <Step title="Create a GET request" title-type="p">
-
     This starts a request for one specific trip.
 
     Open Postman and create a new GET request.
-
   </Step>
 
   <Step title="Enter the endpoint URL" title-type="p">
-
     This tells the API which trip you want.
 
     Replace `{trip_id}` with your actual trip ID:
@@ -444,27 +390,22 @@ What you'll need before you start: the trip ID for the trip you want to look up.
     ```typescript
     https://yoursite.com/wp-json/wptravelengine/api/v1/trips/{trip_id}
     ```
-
   </Step>
 
   <Step title="Add your credentials" title-type="p">
-
     This gives Postman permission to access the trip data.
 
     Go to **Params** or **Headers**, depending on the method you chose, and add your Access-Token and Access-Secret.
 
     <Image />
-
   </Step>
 
   <Step title="Send and review" title-type="p">
-
     This lets you confirm the trip data is coming back correctly.
 
     Click **Send** and view the JSON response for the trip.
 
     <Image />
-
   </Step>
 </Steps>
 
@@ -517,24 +458,20 @@ If you are passing this project to a developer, the next section gives you the k
 You do not need to handle the technical parts yourself. If a developer is helping you, pass these notes along.
 
 <Callout kind="info" collapsed="false">
+  **For webhooks**
 
-**For webhooks**
-
-- Respond to the webhook quickly, ideally in under 5 seconds.
-- Return HTTP 200 immediately, then process the data in the background.
-- Implement idempotency so duplicate webhook deliveries do not create duplicate actions.
-
+  - Respond to the webhook quickly, ideally in under 5 seconds.
+  - Return HTTP 200 immediately, then process the data in the background.
+  - Implement idempotency so duplicate webhook deliveries do not create duplicate actions.
 </Callout>
 
 <Callout kind="info" collapsed="false">
+  **For the API**
 
-**For the API**
-
-- Use pagination with `perpage` to avoid large result sets.
-- Cache responses on your side.
-- Make large data pulls during off-peak hours.
-- Use the `search` parameter to filter results on the server side.
-
+  - Use pagination with `perpage` to avoid large result sets.
+  - Cache responses on your side.
+  - Make large data pulls during off-peak hours.
+  - Use the `search` parameter to filter results on the server side.
 </Callout>
 
 If something does not work as expected, start with the checks below.
@@ -556,13 +493,11 @@ Then make sure you selected the correct event, such as the enquiry event or book
 If the webhook still does not fire, check your WordPress debug log for errors.
 
 <Callout kind="info" collapsed="false">
+  If you are working with a developer, ask them to confirm that the event is firing with WP-CLI by running:
 
-If you are working with a developer, ask them to confirm that the event is firing with WP-CLI by running:
-
-```bash
-wp eval "do_action('wptravelengine.booking.created', 123);"
-```
-
+  ```bash
+  wp eval "do_action('wptravelengine.booking.created', 123);"
+  ```
 </Callout>
 
 ### My webhook keeps getting rejected
@@ -572,13 +507,11 @@ This usually points to a signature mismatch.
 Make sure you are using the webhook secret, not the API secret. Those are different keys.
 
 <Callout kind="info" collapsed="false">
+  If a developer is helping you, ask them to check these points:
 
-If a developer is helping you, ask them to check these points:
-
-- Hash the raw POST body before JSON parsing
-- Include the `sha256=` prefix in the comparison
-- Use a timing-safe comparison such as `hash_equals()`
-
+  - Hash the raw POST body before JSON parsing
+  - Include the `sha256=` prefix in the comparison
+  - Use a timing-safe comparison such as `hash_equals()`
 </Callout>
 
 ### I can't access the API and I keep getting an error
@@ -596,15 +529,13 @@ This usually means you hit the rate limit.
 If you are pulling data into another tool, reduce how often that tool requests data. Caching responses can also help.
 
 <Callout kind="info" collapsed="false">
+  If you are working with a developer, ask them to:
 
-If you are working with a developer, ask them to:
+  - Implement exponential backoff
+  - Cache API responses
+  - Check the `X-RateLimit-Reset` header to see when requests can resume
 
-- Implement exponential backoff
-- Cache API responses
-- Check the `X-RateLimit-Reset` header to see when requests can resume
-
-If you need a higher limit, contact support.
-
+  If you need a higher limit, contact support.
 </Callout>
 
 ### My webhook got turned off automatically
@@ -616,69 +547,50 @@ Check that your endpoint is online and reachable. Also make sure the endpoint re
 Review the webhook logs for the exact failure reason. After fixing the issue, re-enable the webhook in settings.
 
 <Callout kind="info" collapsed="false">
+  If a developer is helping you, ask them to test the endpoint directly with:
 
-If a developer is helping you, ask them to test the endpoint directly with:
-
-```bash
-curl -X POST https://your-endpoint.com/webhook -d '{"test":"data"}'
-```
-
+  ```bash
+  curl -X POST https://your-endpoint.com/webhook -d '{"test":"data"}'
+  ```
 </Callout>
 
 ## Frequently asked questions
 
 <ExpandableGroup>
   <Expandable title="Can I use webhooks and the API at the same time?" default-open="false">
-
-Yes. They do different jobs. Webhooks push data out, and the API pulls data in when another tool asks for it.
-
+    Yes. They do different jobs. Webhooks push data out, and the API pulls data in when another tool asks for it.
   </Expandable>
 
   <Expandable title="Do webhooks send data right away?" default-open="false">
-
-Yes. They usually send within 1-2 seconds after the event happens.
-
+    Yes. They usually send within 1-2 seconds after the event happens.
   </Expandable>
 
   <Expandable title="How many API keys can I create?" default-open="false">
-
-As many as you need. It is a good idea to create separate keys for each integration.
-
+    As many as you need. It is a good idea to create separate keys for each integration.
   </Expandable>
 
   <Expandable title="Can I change what data the webhook sends?" default-open="false">
-
-Yes, but this usually needs developer help. The filter hook is `add_filter('wptravelengine_webhook_payload', function($payload, $event) { ... }, 10, 2);`
-
+    Yes, but this usually needs developer help. The filter hook is `add_filter('wptravelengine_webhook_payload', function($payload, $event) { ... }, 10, 2);`
   </Expandable>
 
   <Expandable title="What happens if the tool I'm sending data to is slow?" default-open="false">
-
-The webhook times out after 30 seconds and then retries with exponential backoff.
-
+    The webhook times out after 30 seconds and then retries with exponential backoff.
   </Expandable>
 
   <Expandable title="Can I turn off the email alerts when a webhook fails?" default-open="false">
-
-Not from the normal settings right now. A developer can filter email sending with `add_filter('wptravelengine_send_webhook_failure_email', '__return_false');`
-
+    Not from the normal settings right now. A developer can filter email sending with `add_filter('wptravelengine_send_webhook_failure_email', '__return_false');`
   </Expandable>
 
   <Expandable title="How do I check if my webhooks are being sent?" default-open="false">
-
-In your WordPress dashboard, go to **Settings**, then **Webhooks & API**, then **Logs**.
-
+    In your WordPress dashboard, go to **Settings**, then **Webhooks & API**, then **Logs**.
   </Expandable>
 
   <Expandable title="What versions do I need?" default-open="false">
-
-You need WP Travel Engine 6.7.0+ and Cart 4.0+. See [What you'll need before you start](#what-youll-need-before-you-start).
-
+    You need WP Travel Engine 6.7.0+ and Cart 4.0+. See [What you'll need before you start](#what-youll-need-before-you-start).
   </Expandable>
 </ExpandableGroup>
 
 <Callout kind="info" collapsed="false">
-
-If you get stuck, you do not need to figure it out alone. Our support team is happy to help you work through the setup or point you in the right direction. Reach out here: [https://wptravelengine.com/support-ticket/](https://wptravelengine.com/support-ticket/)
-
+  If you get stuck, you do not need to figure it out alone. Our support team is happy to help you work through the setup or point you in the right direction. Reach out here: [https://wptravelengine.com/support-ticket/](https://wptravelengine.com/support-ticket/)
 </Callout>
+

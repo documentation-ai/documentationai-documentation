@@ -756,31 +756,31 @@
                         "pages": [
                           {
                             "title": "Destination/Activities Slider 3",
-                            "path": "destination/activities-slider-3"
+                            "path": "destinations/activities-slider-3"
                           },
                           {
                             "title": "Destination/Activities Slider 2",
-                            "path": "destination/activities-slider-2"
+                            "path": "destinations/activities-slider-2"
                           },
                           {
                             "title": "Destination/Activities Slider 1",
-                            "path": "destination/activities-slider-1"
+                            "path": "destinations/activities-slider-1"
                           },
                           {
                             "title": "Destination/Activities Module 2",
-                            "path": "destination/activities-module-2"
+                            "path": "destinations/activities-module-2"
                           },
                           {
                             "title": "Destination/Activities Module 1",
-                            "path": "destination/activities-module-1"
+                            "path": "destinations/activities-module-1"
                           },
                           {
                             "title": "Destination/Activities 2",
-                            "path": "destination/activities-2"
+                            "path": "destinations/activities-2"
                           },
                           {
                             "title": "Destination/Activities 1",
-                            "path": "destination/activities-1"
+                            "path": "destinations/activities-1"
                           },
                           {
                             "title": "Trips List",
@@ -964,43 +964,16 @@
                     "groups": [
                       {
                         "group": "Configuración general",
-                        "pages": [
-                          {
-                            "title": "Instalación y configuración",
-                            "path": "es/installation"
-                          },
-                          {
-                            "title": "Cómo configurar la moneda",
-                            "path": "es/how-to-configure-currency-settings"
-                          }
-                        ]
+                        "pages": []
                       },
                       {
                         "group": "Pagos e impuestos",
-                        "pages": [
-                          {
-                            "title": "Cómo añadir PayPal Standard",
-                            "path": "es/how-to-add-paypal-standard"
-                          },
-                          {
-                            "title": "Cómo configurar los impuestos",
-                            "path": "es/how-to-configure-tax-settings"
-                          }
-                        ]
+                        "pages": []
                       },
                       {
                         "group": "Complementos Pro",
                         "icon": "layers",
-                        "pages": [
-                          {
-                            "title": "Pago parcial",
-                            "path": "es/partial-payment"
-                          },
-                          {
-                            "title": "Añadir fechas excluidas",
-                            "path": "es/exclude-dates"
-                          }
-                        ]
+                        "pages": []
                       }
                     ]
                   }
