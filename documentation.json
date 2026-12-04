@@ -56,12 +56,8 @@
                             "path": "how-to-add-trip-info"
                           },
                           {
-                            "title": "How to Add a Trip Gallery",
-                            "path": "how-to-add-a-trip-gallery"
-                          },
-                          {
                             "title": "How to Add Trip Includes and Excludes",
-                            "path": "how-to-add-trip-includes-and-excludes"
+                            "path": "trip-includes-and-excludes"
                           },
                           {
                             "title": "How to add Image Gallery?",
@@ -70,6 +66,10 @@
                           {
                             "title": "How to display a Trip Duration on the single trip page?",
                             "path": "how-to-display-a-trip-duration-on-the-single-trip-page"
+                          },
+                          {
+                            "title": "Group Booking Discounts",
+                            "path": "group-booking-discounts"
                           }
                         ]
                       },
