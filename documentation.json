@@ -1603,6 +1603,14 @@
     {
       "source": "/install-and-activate-travel-monster-pro-license",
       "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/wordpress-themes/:section/:page",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/altus-ai/getting-started-with-altus-ai",
+      "destination": "/getting-started-with-altus-ai"
     }
   ]
 }
