@@ -1,0 +1,64 @@
+---
+title: Colors and Typography
+description: Choose heading, body, and code fonts for your published documentation site using Site Config or documentation.json.
+---
+
+## Choose fonts
+
+Set separate fonts for headings, body text, and code on your published documentation site.
+
+Headings and body text use the same selection of font families:
+
+- Inter
+- Roboto
+- Open Sans
+- Montserrat
+- Poppins
+- Source Sans 3
+- DM Sans
+- Playfair Display
+- Plus Jakarta Sans
+- Geist
+
+For code, choose from:
+
+- JetBrains Mono
+- Roboto Mono
+- Source Code Pro
+- Fira Code
+- Geist Mono
+
+## Set fonts in Site Config
+
+<Steps>
+  <Step title="Open font settings">
+
+  Open **Site Config**, then select **Brand & Theme > Fonts**.
+
+  </Step>
+  <Step title="Choose font families">
+
+  Select a heading font, a body text font, and a code font from the available lists.
+
+  </Step>
+</Steps>
+
+## Set fonts in documentation.json
+
+Use the `fonts` object in `documentation.json` to configure font families. For example, set the heading font to Playfair Display:
+
+```json
+{
+  "fonts": {
+    "heading": {
+      "family": "Playfair Display"
+    }
+  }
+}
+```
+
+<Callout kind="info">
+
+Font family names must match the lists above exactly. Other names are ignored.
+
+</Callout>

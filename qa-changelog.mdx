@@ -2,6 +2,58 @@
 title: Release Notes
 description: 'Changes, fixes, and improvements across versions'
 ---
+<Update label="2026-11-26" description="Math rendering, font configuration, monorepos, team roles, Assistant API, email verification, and agent feedback" tags={["feature","improvement"]}>
+  ## Math rendering
+
+  Enable **Render math** in Site Config to render Inline math and Block math with LaTeX in the editor and on your published site. Math is off by default and can also be enabled with `math.latex` in `documentation.json`.
+
+  See [Math](/components/math).
+
+  ## Font configuration
+
+  Choose heading, body text and code fonts from fixed lists in Site Config, or configure them in the `fonts` object in `documentation.json`.
+
+  See [Colors and typography](/customize/colors-and-typography).
+
+  ## Monorepo support
+
+  Connect a GitHub or GitLab repository with `documentation.json` in a subfolder. Multiple projects can publish from separate, non-overlapping folders in the same repository, and a push deploys only the projects whose folders changed.
+
+  See [Monorepo](/integrations/monorepo).
+
+  ## Documentation roles and team management
+
+  Manage organization access with Owner and Member roles, and assign Viewer, Commenter, Editor or Admin roles per project. Viewer, Commenter and Editor require the Professional plan or above; on other plans, everyone is an Admin.
+
+  See [Team management](/account-and-billing/team-management).
+
+  ## Assistant API
+
+  Connect tools to your docs assistant at `https://api.documentation.ai/api/v1/assistant` to receive answers with sources. An Admin can create a key under **Settings > Assistant API** and send it using Bearer authentication. The API provides answers, feedback, reader credentials, key and conversation endpoints.
+
+  See [Assistant API](/ai/assistant-api) and [Assistant API reference](/api-reference/assistant-api/overview).
+
+  ## Email verification access control
+
+  Let readers sign in with a one-time email code without a password or identity provider. Email verification requires a Pro plan or higher and supports request-based or automatic access, with optional consent.
+
+  See [Email verification](/customize/access-control/email-verification).
+
+  ## Agent feedback through Reader MCP
+
+  Agents can use the Reader MCP Server's `submit_feedback` tool to report documentation issues. Feedback is recorded as a dislike marked **AI Agent**, and analytics includes a **From** column and filter to distinguish agent feedback from reader feedback.
+
+  See [Reader MCP Server](/ai/reader-mcp-server) and [Analytics overview](/analytics/overview).
+
+  ## Improvements
+
+  - **API playground request settings**: Configure `api.playground.proxy` and `credentials` to control how requests are sent. Direct browser requests require CORS. See [Interactive playground setup](/api-documentation-and-playground/interactive-playground-setup).
+  - **Published site sign-out**: Control the navbar sign-out button in Access Control, or use `window.dai.auth` and the `dai:sign-out` event for custom behavior. See [Access control](/customize/access-control/overview).
+  - **ChatGPT plugin for Authoring MCP**: Install the Documentation.AI plugin without an API key and use its **Update documentation** skill for changes on a separate branch. See [Authoring MCP Server](/ai/authoring-mcp-server).
+  - **Authoring MCP directory install**: Add the Claude connector or ChatGPT plugin from their respective directories without entering the server URL. A connector already added in Claude is also available in Claude Code when you sign in with your Claude account. See [Authoring MCP Server](/ai/authoring-mcp-server).
+  - **JWT and OAuth email claim**: An optional `email` claim records the reader's email with page feedback. See [JWT](/customize/access-control/jwt) and [OAuth](/customize/access-control/oauth).
+</Update>
+
 <Update label="2026-10-29" description="Announcement banners, per-language footers, GitLab context repositories, agent and MCP improvements, and fixes" tags={["feature","improvement","fix"]}>
   ## Announcement banners
 
@@ -124,3 +176,4 @@ description: 'Changes, fixes, and improvements across versions'
   - **Sidebar scroll isolation**: Sidebar auto-scroll now moves only the sidebar container, keeping the main page from jumping.
   - **MCP Reader dashboard improvements**: Added auth-aware endpoint display, reusable MCP URL cards, an expanded Authoring MCP tool list, and setup documentation links.
 </Update>
+

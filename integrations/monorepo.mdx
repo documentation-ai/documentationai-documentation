@@ -1,0 +1,29 @@
+---
+title: Monorepo
+description: Connect a documentation project to a subfolder in a GitHub or GitLab repository and publish multiple projects from one repository.
+---
+
+## Connect a documentation subfolder
+
+Use a monorepo connection when your project's `documentation.json` is in a subfolder rather than at the repository root. The setup is the same for GitHub and GitLab.
+
+<Steps>
+  <Step title="Connect your repository">
+
+  In your project's Git connection settings, connect the GitHub or GitLab repository that contains your documentation.
+
+  </Step>
+  <Step title="Choose the documentation folder">
+
+  Turn on **Monorepo** and enter the folder containing the project's `documentation.json`, such as `docs` or `apps/docs`.
+
+  </Step>
+</Steps>
+
+## Publish multiple projects from one repository
+
+Several projects can publish from the same repository. Give each project its own non-overlapping folder. A push deploys only the projects whose folders it changed.
+
+## Change the documentation folder
+
+To change a project's folder after connecting the repository, open **Settings → Git Settings** and update the folder.

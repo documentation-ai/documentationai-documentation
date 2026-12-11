@@ -1,0 +1,67 @@
+---
+title: Math and LaTeX
+description: Write inline and block LaTeX equations in Documentation.AI pages and enable KaTeX rendering in the editor and on your published site.
+---
+
+## Write mathematical notation
+
+Documentation.AI renders LaTeX with KaTeX in the editor and on your published documentation site, in both light and dark themes.
+
+## Enable math rendering
+
+Math rendering is off by default. To enable it, turn on **Render math** under **Site Config → Brand & Theme → Math**.
+
+Alternatively, add the `math.latex` setting to `documentation.json`:
+
+```json
+{
+  "math": {
+    "latex": true
+  }
+}
+```
+
+<ParamField body="math.latex" param-type="boolean" show-location="false">
+
+Set to `true` to render LaTeX math. The default is `false`.
+
+</ParamField>
+
+<Callout kind="info">
+
+When math rendering is off, dollar signs remain plain text.
+
+</Callout>
+
+## Choose a math format
+
+Use inline math for notation within a sentence and block math for an equation that needs its own line.
+
+<Tabs>
+  <Tab title="Inline math">
+
+  Wrap LaTeX in single dollar signs to place an expression within text:
+
+  ```markdown
+  The relationship is $E = mc^2$.
+  ```
+
+  The relationship is $E = mc^2$.
+
+  </Tab>
+  <Tab title="Block math">
+
+  Place LaTeX between `$$` lines to display an equation on its own:
+
+  ```markdown
+  $$
+  E = mc^2
+  $$
+  ```
+
+  $$
+  E = mc^2
+  $$
+
+  </Tab>
+</Tabs>
