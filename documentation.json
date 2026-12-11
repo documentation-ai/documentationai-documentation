@@ -32,6 +32,10 @@
                         "icon": "rocket",
                         "pages": [
                           {
+                            "title": "Broken Link Check test",
+                            "path": "blc-e2e/overview"
+                          },
+                          {
                             "title": "Math Toggle Check",
                             "path": "math-toggle-check"
                           },
