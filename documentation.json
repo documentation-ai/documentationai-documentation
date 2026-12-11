@@ -1551,6 +1551,58 @@
     {
       "source": "/article/:slug*",
       "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/docs/:slug*",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/altus-ai/:slug*",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/create-and-manage-trips/:slug*",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/email-notifications/:slug*",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/wordpress-themes/:slug*",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/qa-seq/:slug*",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/addon/fsd-global-settings",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/create-trip",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/payments",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/customization",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/currency-settings",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/pages",
+      "destination": "/how-to-add-a-trip-gallery"
+    },
+    {
+      "source": "/install-and-activate-travel-monster-pro-license",
+      "destination": "/how-to-add-a-trip-gallery"
     }
   ]
 }
