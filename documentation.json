@@ -1542,5 +1542,11 @@
   },
   "math": {
     "latex": true
-  }
+  },
+  "redirects": [
+    {
+      "source": "/blc-shots-test",
+      "destination": "/how-to-add-a-trip-gallery"
+    }
+  ]
 }
