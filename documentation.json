@@ -1357,10 +1357,6 @@
                     "path": "configure-menus"
                   },
                   {
-                    "title": "Posts & Pages Settings",
-                    "path": "posts-pages-settings"
-                  },
-                  {
                     "title": "Footer Settings",
                     "path": "footer-settings"
                   },
