@@ -1542,5 +1542,11 @@
   },
   "math": {
     "latex": true
-  }
+  },
+  "redirects": [
+    {
+      "source": "/blc-r9-unused",
+      "destination": "/how-to-add-trip-info"
+    }
+  ]
 }
