@@ -1547,6 +1547,10 @@
     {
       "source": "/blc-r9-unused",
       "destination": "/how-to-add-trip-info"
+    },
+    {
+      "source": "/article/configure-menus",
+      "destination": "/how-to-add-trip-info"
     }
   ]
 }
