@@ -1542,11 +1542,5 @@
   },
   "math": {
     "latex": true
-  },
-  "redirects": [
-    {
-      "source": "/altus-setup",
-      "destination": "/getting-started-with-altus-ai"
-    }
-  ]
+  }
 }
